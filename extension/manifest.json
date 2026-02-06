@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Redflagly",
+  "version": "0.3",
+  "description": "AI tool som analyserar webbsidor",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
